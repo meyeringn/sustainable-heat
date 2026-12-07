@@ -35,7 +35,7 @@ Of those, **2,060 ZIP codes** (82.4%) are flagged for proactive public health in
 
 ## The Core Judgment
 
-In 2023, heat killed **2,415 Americans** — the highest count in 45 years. That number is an undercount.
+In 2023, death records counted **2,325 heat-related deaths**, the most on record ([JAMA, 2024, via TIME](https://time.com/7014972/heat-related-deaths-increased-research)). That number is an undercount: NPR and Boston University estimate about 9,000 heat-affected deaths a year ([NPR, 2026](https://www.npr.org/2026/08/31/nx-s1-5724225/heat-wave-death-toll-tracker)).
 Missing a high-risk community during a heat wave means preventable deaths.
 SustAInable is calibrated to minimize false negatives.
 

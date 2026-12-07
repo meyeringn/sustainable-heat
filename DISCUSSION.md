@@ -24,8 +24,10 @@ features may not accurately describe a 2012 neighborhood
 the way 2024 features describe a 2024 neighborhood?
 
 ## 3. The Undercount Problem
-The gap between 2,415 official heat deaths and ~11,000
-estimated heat deaths is not random. Deaths are more
+The gap between the official count (2,325 heat deaths in
+2023, per a 2024 JAMA research letter) and estimates of
+about 9,000 heat-affected deaths a year (NPR and Boston
+University, 2026) is not random. Deaths are more
 likely to be undercounted in communities that are
 already underserved by health data infrastructure —
 the same communities SustAInable is trying to prioritize.

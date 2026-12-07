@@ -17,12 +17,12 @@ I am a Disabled Philadelphian. I have Congenital Central Hypoventilation Syndrom
 
 We are not alone.
 
-- The official US count for heat-related deaths in 2023: **2,415**
-- The estimated real count: **~11,000**
-- Heat-related deaths have risen **117% since 1999**
+- The official US count of heat-related deaths in 2023: **2,325**, the most on record ([JAMA research letter, Howard et al., 2024, via TIME](https://time.com/7014972/heat-related-deaths-increased-research))
+- A better estimate: about **9,000** US deaths a year affected by heat from 2018 to 2025, roughly five times the official average ([NPR and Boston University, 2026](https://www.npr.org/2026/08/31/nx-s1-5724225/heat-wave-death-toll-tracker))
+- Heat-related deaths rose **117% from 1999 to 2023** ([JAMA, via TIME](https://time.com/7014972/heat-related-deaths-increased-research))
 - Disabled people face a **5x relative risk** of heat illness compared to non-disabled people during extreme heat events
 
-The gap between 2,415 and 11,000 is not a measurement error. It is a policy failure — and a data problem.
+The gap between the official count and the estimate is not a measurement error. It is a policy failure — and a data problem.
 
 Two federal tools exist to help cities respond. **NOAA HeatRisk** tells you *when* a dangerous heat event is coming. The **CDC Heat and Health Index** tells you which neighborhoods are *structurally* vulnerable. What neither tool answers is the question that actually matters five days before a heat event:
 
