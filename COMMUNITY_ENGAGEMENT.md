@@ -183,7 +183,7 @@ who is accountable to his neighbors.
 ---
 
 **Nico Meyering, MPA**
-nicmeyering@gmail.com ·
+meyeringn@gmail.com ·
 [LinkedIn](https://www.linkedin.com/in/nicolasmeyering)
 
 *Chairman, Philadelphia Mayor's Commission on

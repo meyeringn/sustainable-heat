@@ -47,4 +47,4 @@ SustAInable is calibrated to minimize false negatives.
 1. Select your operating threshold — full trade-off curve in outputs folder
 1. Import `sustainable_agency_report.csv` directly into outreach planning systems
 
-Contact: **[nicmeyering@gmail.com](mailto:nicmeyering@gmail.com)** · [LinkedIn](https://www.linkedin.com/in/nicolasmeyering)
+Contact: **[meyeringn@gmail.com](mailto:meyeringn@gmail.com)** · [LinkedIn](https://www.linkedin.com/in/nicolasmeyering)

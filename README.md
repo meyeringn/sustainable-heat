@@ -1,5 +1,7 @@
 # SustAInable
 
+> **This project is archived (December 2026).** It's a finished capstone from the Equitech Futures Civic Tech Institute 2026: a design and exploratory notebooks, with a model trained on synthetic data. It hasn't been tested on real heat illness records, and no further work is planned.
+
 ### Neighborhood-Level Heat Illness Risk Prediction Before the Crisis, Not After
 
 [![Status](https://img.shields.io/badge/status-design%20memo%20%7C%20seeking%20partners-orange)](https://github.com/)
@@ -147,7 +149,7 @@ All datasets are publicly accessible. No proprietary data required.
 
 ## Current Status
 
-> **Phase 2 — EDA in progress** Design memo complete. Exploratory daya analysis notebook now live. Seeking public health, climate equity, and development partners.
+> **Phase 2 — EDA in progress** Design memo complete. Exploratory data analysis notebook now live. Seeking public health, climate equity, and development partners.
 
 SustAInable was developed as a supplemental capstone project through the [Equitech Futures Civic Tech Institute (CTI) 2026](https://www.equitechfutures.com/) cohort. The model architecture, feature schema, data strategy, and equity framework are fully designed. Implementation is the next step.
 
@@ -164,7 +166,7 @@ SustAInable was developed as a supplemental capstone project through the [Equite
 
 **Nico Meyering, MPA**  
 Philadelphia, PA  
-[LinkedIn](https://www.linkedin.com/in/nicolasmeyering) · [nicmeyering@gmail.com](mailto:nicmeyering@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/nicolasmeyering) · [meyeringn@gmail.com](mailto:meyeringn@gmail.com)
 
 *Chairman, Philadelphia Mayor’s Commission on People with Disabilities*  
 *VP of Growth & Partnerships, Net Impact Philadelphia*  
