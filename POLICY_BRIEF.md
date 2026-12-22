@@ -4,7 +4,7 @@
 **Prepared by:** Nico Meyering, MPA
 **For:** Municipal emergency managers, public health directors,
 city council members, and community-based organization leaders
-**Contact:** nicmeyering@gmail.com ·
+**Contact:** meyeringn@gmail.com ·
 [LinkedIn](https://www.linkedin.com/in/nicolasmeyering)
 
 ---

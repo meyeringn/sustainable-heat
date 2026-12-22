@@ -46,7 +46,7 @@ The most significant data engineering challenge in this project is constructing 
 This project is not yet at the pull request stage. If you’re interested in contributing, please reach out directly:
 
 **Nico Meyering, MPA**
-[LinkedIn](https://www.linkedin.com/in/nicolasmeyering) · [nicmeyering@gmail.com](mailto:nicmeyering@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/nicolasmeyering) · [meyeringn@gmail.com](mailto:meyeringn@gmail.com)
 
 Please include a brief note on your background and how you’d like to be involved. I respond to everyone.
 
